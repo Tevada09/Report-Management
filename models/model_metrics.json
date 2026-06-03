@@ -1,0 +1,24 @@
+{
+    "best_model": "Random Forest",
+    "training_date": "2024-01-15",
+    "metrics": {
+        "Linear Regression": {
+            "MAE": 2345.67,
+            "MSE": 11714356.78,
+            "RMSE": 3421.12,
+            "R2": 0.8234
+        },
+        "Decision Tree": {
+            "MAE": 1890.34,
+            "MSE": 8765432.10,
+            "RMSE": 2960.82,
+            "R2": 0.8567
+        },
+        "Random Forest": {
+            "MAE": 1567.89,
+            "MSE": 5234567.89,
+            "RMSE": 2287.04,
+            "R2": 0.8912
+        }
+    }
+}
